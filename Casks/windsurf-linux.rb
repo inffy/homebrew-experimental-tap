@@ -1,8 +1,8 @@
 cask "windsurf-linux" do
   os linux: "linux"
 
-  version "3.15.14,cfa79668e1a5e000e036cea74fc23449b0aedec3-c16c32bf7d9d42345cd0c798c527a68e"
-  sha256 "6cd616eae9890237d2b77d0d410fc6f83151eacce0c862bfb707e2c5d9eac703"
+  version "3.16.16,37875ab7ce1e905092aec1eeb40198d22417fee3-7b0d0aa80610ce183564bd66dae8cdc3"
+  sha256 "93be2354678d65edafc7f21e4477e6b615bd2b2e0f638f01c981dffc8f5ec383"
 
   url "https://windsurf-stable.codeiumdata.com/linux-x64/stable/#{version.csv.second}/Devin-linux-x64-#{version.csv.first}.tar.gz"
   name "Windsurf (Devin)"
