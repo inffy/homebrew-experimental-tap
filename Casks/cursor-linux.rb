@@ -2,9 +2,9 @@ cask "cursor-linux" do
   arch arm: "arm64", intel: "x64"
   file_arch = on_arch_conditional arm: "aarch64", intel: "x86_64"
 
-  version "3.32.24,35373c21b6adbc9abeeaff77fdc78e2c008ba8a2"
-  sha256 arm64_linux:  "b55a836b46ee9ea14061ef957b28549d37e4142201b067b81406364bf640c453",
-         x86_64_linux: "bc0298c35652c6fdd24c9b3d509cb998805ec3ed69bef731de9a9933cd899f3f"
+  version "3.33.34,da7d658efea8dca5259143d66fbb2bbf4d289fc2"
+  sha256 arm64_linux:  "e4d07366aa2883879bfde9f6792bddcc657f5a1e7a218fe58e79fbd14950a16b",
+         x86_64_linux: "e46624a2cb909b50d909ffb4b0da720ec618204875b30aed77a010b49a1fc13d"
 
   url "https://downloads.cursor.com/production/#{version.csv.second}/linux/#{arch}/Cursor-#{version.csv.first}-#{file_arch}.AppImage"
   name "Cursor"
