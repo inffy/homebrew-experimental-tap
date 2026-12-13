@@ -3,9 +3,9 @@ cask "chatgpt-linux" do
   deb_arch = on_arch_conditional arm: "arm64", intel: "amd64"
   os linux: "linux"
 
-  version "26.1209.21633"
-  sha256 arm64_linux:  "0aee648979e75cc6f0025f94c7baf08f9f2cc7822cfe0514cf0707d4a14b1de3",
-         x86_64_linux: "eab6957637c92d7ecaeccaa68fc387464b60b2c6c01ec48d14e40363aed8263d"
+  version "26.1209.41427"
+  sha256 arm64_linux:  "391fe417df4ff74bb418651f6641b838db971e4103a84e81467e787da4a9ceb7",
+         x86_64_linux: "12290290b6f294f75aa632719abfdff92a62f1376a448302730648a2de96daeb"
 
   url "https://persistent.oaistatic.com/codex-app-prod/linux/rpm/#{arch}/chatgpt-#{version}-1.#{arch}.rpm"
   name "ChatGPT"
